@@ -1,0 +1,12 @@
+{
+  "name": "moss-at-the-gate",
+  "version": "1.0.0",
+  "description": "A pixel-art game where you teach a real neural network, watch it learn the wrong thing, and find out why.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test test/*.test.js",
+    "balance": "node tools/balance.js"
+  }
+}
