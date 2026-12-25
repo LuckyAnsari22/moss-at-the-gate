@@ -2,7 +2,7 @@
 
 **A pixel-art game where you teach a real neural network, watch it learn the wrong thing, and find out why.**
 
-ForgeHacks December 2026 · AI + Education · [Play it](PASTE_YOUR_LINK) · [Watch the demo](PASTE_YOUR_VIDEO)
+ForgeHacks December 2026 · AI + Education · [Play it](https://luckyansari22.github.io/moss-at-the-gate/) · [Watch the demo](PASTE_YOUR_VIDEO)
 
 ![Title screen](docs/title.png)
 
